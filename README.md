@@ -10,12 +10,12 @@ Developed by **Jestopher F. Quirino**.
 
 Download the latest Android APK directly from the **Releases** section:
 
-- **Latest Release**: `v2.3.0` (see the **Releases** tab on the right sidebar, or `/releases/latest`)
+- **Latest Release**: `v2.4.0` (see the **Releases** tab on the right sidebar, or `/releases/latest`)
 - **APK SHA-256 Checksum**:
   ```text
   63B102E9EC4E10168E6D3DE2464E17D07FF701C5E482F658B2D0C68C0D85B169
   ```
-- **Auto-Updates for Existing APK Users**: If you already installed the APK from `v2.2.0`, it automatically loads `v2.3.0` the next time you open the app with an internet connection. No APK reinstall is required.
+- **Auto-Updates for Existing APK Users**: If you already installed the APK from `v2.2.0` or `v2.3.0`, it automatically loads `v2.4.0` the next time you open the app with an internet connection. No APK reinstall is required.
 
 ### Installing on Android
 1. Download the `.apk` file from **Releases > Assets**.
@@ -39,6 +39,7 @@ Download the latest Android APK directly from the **Releases** section:
 - **Accumulated Odometer + Trip A / Trip B**: Lifetime GPS odometer (Haversine distance with drift, poor-accuracy, and spike filters) plus two independent resettable sub-odometers.
 - **Offline Ready (Hide Live Map)**: 1-tap **Hide Map** mode removes map tile usage while riding offline (and expands Ride Mode dashboards to 100% full screen) while continuing to record all GPS coordinates and telemetry locally.
 - **Auto-Pause & Auto-Resume**: Optional stationary auto-pause (30s, 45s, 60s, or 2 min) that resumes automatically when movement is detected.
+- **Automatic CVT Bassy Exhaust Simulator (Bluetooth Speaker Tuned)**: Real-time pure Web Audio 4-stroke CVT exhaust synthesizer synced to interpolated 60fps GPS speed, hardware accelerometer launch lead, and road incline. Models authentic idle thump, centrifugal clutch launch flare, CVT variator torque band, uphill load, and off-throttle coasting rumble with 3 exhaust profiles (*Deep 155cc Bassy Pipe*, *300cc Maxi-Scooter Deep Rumble*, *Sport Open Exhaust Bark*), adjustable Bluetooth bass resonator boost (0 to 14 dB), 1-tap `CVT` toggle on the Tracker, and a parked bench rev test slider in Settings.
 - **EV Audio Chimes & Haptics**: Synthesized Web Audio startup, lower standby ready chime until moving, pause/resume, shutdown, GPS drop warning, and 6-second milestone chimes at 30, 40, 50+ km/h with synchronized speedometer flashes and Android vibration.
 
 ### Multi-Chemistry Battery Monitor & Charging Advisor
